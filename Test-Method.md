@@ -1,0 +1,23 @@
+To test this in an automated way, we don't have access to large quantities or real user statements, or a reasonable way to independently compare the statements to check the process against. So, we will simulate it with a numerical proxy.
+
+Each proxy-participants will generate random numbers as statements.  For now lets say between 1 and 100.
+Each proxy-participant will group and rank statements (numbers) using slightly different  methods
+1. Group statements (numbers) if within 1.  
+  1.1 Withing the group choose the smallest as representative  
+  1.2 Rank the smallest 2 as most important
+2. If statements are within 2.  
+  2.1 Within the group choose the most largest as representative  
+  2.2 Rank the largest 2 as most important
+3. Will never group statements.  
+  3.1 Will randomly choose 2 to rank as most important. 
+4. We may define other proxy-participant types as we go.
+
+When generating test data for the previous W-1 participants, the proxy participants will have different frequencies of occurrence. 
+
+The tests will be written in Jest.
+The tests will use the APIs to create the statements and interact with them. The statements will be a number encoded as a string.
+
+
+
+
+
