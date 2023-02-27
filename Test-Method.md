@@ -1,5 +1,10 @@
 To test this in an automated way, we don't have access to large quantities or real user statements, or a reasonable way to independently compare the statements to check the process against. So, we will simulate it with a numerical proxy.
 
+There are two levels of testing that we need:
+1. Unit testing for the APIs that the client will call
+2. Sanity test of the idea - does the tournament style grouping and ranking by humans yield a result that is comparable (good enough) to what you would get if the humans grouped and ranked all the items. 
+
+
 Each actor will generate random numbers as statements.  For now lets say between 1 and 100.
 Each actor will group and rank statements (numbers) using slightly different  methods
 1. Group statements (numbers) if within 1.  
